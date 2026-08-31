@@ -53,6 +53,9 @@ const Index = () => {
           <p className="text-center text-xs text-muted-foreground">
             Built for educational purposes • All analysis happens in your browser
           </p>
+          <p className="text-center text-xs text-muted-foreground mt-1">
+            Made by Aadi Manu
+          </p>
         </footer>
       </div>
     </div>
